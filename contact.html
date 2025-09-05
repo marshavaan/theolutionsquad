@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - TheSolutionSquad</title>
+    <meta name="description" content="Contact TheSolutionSquad for professional handyman services in Singapore. Get your free quote today for plumbing, electrical, carpentry, and home repairs.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">TheSolutionSquad</a>
+            <nav>
+                <div class="menu-toggle" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <article class="article fade-in-up">
+                <h1>Contact TheSolutionSquad</h1>
+                
+                <p>Ready to get your home or office repairs handled by Singapore's most trusted handyman service? We're here to help with all your maintenance and repair needs. Whether you need emergency plumbing, electrical work, carpentry, or general repairs, our experienced team is ready to provide fast, reliable, and professional service.</p>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">📞</div>
+                        <h3>Call Us</h3>
+                        <p><strong>+65 1234 5678</strong></p>
+                        <p>Available 24/7 for emergency services</p>
+                        <p>Regular hours: Mon-Fri 8AM-6PM, Sat 9AM-5PM</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">✉️</div>
+                        <h3>Email Us</h3>
+                        <p><strong>info@thesolutionsquad.sg</strong></p>
+                        <p>We respond to all emails within 2 hours during business hours</p>
+                        <p>For urgent matters, please call instead</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">📍</div>
+                        <h3>Service Areas</h3>
+                        <p><strong>Island-wide Coverage</strong></p>
+                        <p>We serve all areas of Singapore</p>
+                        <p>Same-day service available in most locations</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">🚨</div>
+                        <h3>Emergency Services</h3>
+                        <p><strong>24/7 Emergency Line</strong></p>
+                        <p>Plumbing emergencies, electrical issues, security repairs</p>
+                        <p>Rapid response within 1 hour</p>
+                    </div>
+                </div>
+
+                <h2>Get Your Free Quote</h2>
+                
+                <p>Fill out the form below to receive a detailed quote for your project. We provide transparent pricing with no hidden fees, and our estimates are valid for 30 days. For emergency services, please call us directly at +65 1234 5678.</p>
+
+                <form class="contact-form" id="quoteForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">Property Address</label>
+                        <input type="text" id="address" name="address" placeholder="Street address, postal code">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Type of Service Needed *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="plumbing">Plumbing</option>
+                            <option value="electrical">Electrical</option>
+                            <option value="carpentry">Carpentry</option>
+                            <option value="general-repairs">General Repairs</option>
+                            <option value="multiple">Multiple Services</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="urgency">Urgency Level *</label>
+                        <select id="urgency" name="urgency" required>
+                            <option value="">Select urgency</option>
+                            <option value="emergency">Emergency (within 1 hour)</option>
+                            <option value="urgent">Urgent (same day)</option>
+                            <option value="soon">Soon (within 2-3 days)</option>
+                            <option value="flexible">Flexible (within 1 week)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Project Description *</label>
+                        <textarea id="description" name="description" rows="5" placeholder="Please describe the work needed, including any specific requirements or concerns..." required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="budget">Estimated Budget Range</label>
+                        <select id="budget" name="budget">
+                            <option value="">Select budget range</option>
+                            <option value="under-200">Under $200</option>
+                            <option value="200-500">$200 - $500</option>
+                            <option value="500-1000">$500 - $1,000</option>
+                            <option value="1000-2000">$1,000 - $2,000</option>
+                            <option value="over-2000">Over $2,000</option>
+                            <option value="unsure">Not sure</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="preferred-time">Preferred Contact Time</label>
+                        <input type="text" id="preferred-time" name="preferred-time" placeholder="e.g., Weekday mornings, after 6PM, weekends">
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Get Free Quote</button>
+                </form>
+
+                <div class="highlight-box">
+                    <h4>What Happens Next?</h4>
+                    <p>After you submit your request, here's what you can expect:</p>
+                    <ul>
+                        <li><strong>Immediate Confirmation:</strong> You'll receive an email confirmation within minutes</li>
+                        <li><strong>Quick Response:</strong> Our team will contact you within 2 hours during business hours</li>
+                        <li><strong>Free Assessment:</strong> We'll schedule a convenient time for a free on-site assessment if needed</li>
+                        <li><strong>Detailed Quote:</strong> You'll receive a comprehensive quote with transparent pricing</li>
+                        <li><strong>Flexible Scheduling:</strong> We'll work around your schedule to complete the work</li>
+                    </ul>
+                </div>
+
+                <h2>Why Choose TheSolutionSquad?</h2>
+
+                <p>When you contact TheSolutionSquad, you're choosing Singapore's most reliable handyman service with over a decade of experience serving satisfied customers across the island. Our commitment to quality workmanship, transparent pricing, and exceptional customer service has made us the preferred choice for homeowners and businesses alike.</p>
+
+                <p>All our technicians are fully licensed, insured, and background-checked for your peace of mind. We use only high-quality materials and professional-grade tools to ensure lasting results. Every job comes with our satisfaction guarantee – if you're not completely happy with our work, we'll make it right at no additional cost.</p>
+
+                <p>Our comprehensive service offering means you can rely on us for virtually any repair or maintenance challenge, from minor fixes to major renovations. We pride ourselves on punctuality, cleanliness, and respectful treatment of your property, ensuring a positive experience from start to finish.</p>
+
+                <h2>Service Areas</h2>
+
+                <p>TheSolutionSquad provides handyman services throughout Singapore, including all residential and commercial areas. Our strategically located teams ensure rapid response times and same-day service availability in most locations. Whether you're in the city center, suburban neighborhoods, or industrial areas, we're equipped to serve your needs efficiently and professionally.</p>
+
+                <p>We maintain service vehicles stocked with common parts and tools in key locations across the island, enabling us to complete many repairs on the first visit. For larger projects requiring specialized materials, we coordinate delivery and scheduling to minimize disruption to your daily routine.</p>
+
+                <h2>Emergency Services</h2>
+
+                <p>Home and office emergencies don't wait for convenient times, which is why TheSolutionSquad offers 24/7 emergency services for urgent plumbing, electrical, and security issues. Our emergency response team is equipped to handle burst pipes, electrical failures, lock-outs, and other urgent situations that require immediate attention.</p>
+
+                <p>When you call our emergency line, you'll speak directly with a qualified technician who can provide immediate guidance and dispatch a service team to your location. Our goal is to arrive within one hour for true emergencies, with the tools and expertise needed to resolve the situation quickly and safely.</p>
+
+                <p>Emergency service rates apply for after-hours calls, but we believe in fair pricing even during urgent situations. We'll always provide upfront pricing before beginning any work, so you know exactly what to expect with no surprise charges.</p>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>TheSolutionSquad</h3>
+                <p>Your trusted handyman service in Singapore. We provide expert solutions for all your home repair and maintenance needs.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <p>Plumbing repairs and installation</p>
+                <p>Electrical work and troubleshooting</p>
+                <p>Carpentry and woodwork</p>
+                <p>General home repairs</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>Email: info@thesolutionsquad.sg</p>
+                <p>Phone: +65 1234 5678</p>
+                <p>Available 24/7 for emergencies</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TheSolutionSquad. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.getElementById('nav-menu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('nav-menu').classList.remove('active');
+            });
+        });
+
+        // Handle form submission
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Simple validation
+            if (!data.name || !data.email || !data.phone || !data.service || !data.urgency || !data.description) {
+                alert('Please fill in all required fields marked with *');
+                return;
+            }
+            
+            // Simulate form submission
+            alert('Thank you for your quote request! We will contact you within 2 hours during business hours.');
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Add form field validation
+        document.querySelectorAll('input[required], select[required], textarea[required]').forEach(field => {
+            field.addEventListener('blur', function() {
+                if (!this.value.trim()) {
+                    this.style.borderColor = '#e74c3c';
+                } else {
+                    this.style.borderColor = '#ecf0f1';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
